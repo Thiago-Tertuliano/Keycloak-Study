@@ -1,0 +1,28 @@
+# Segredos e env local
+.env
+.env.*
+!.env.example
+
+# Binários Go (Windows e genérico)
+*.exe 
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+/out/
+
+# Testes / Cobertura
+*.test 
+*.out
+coverage.*
+profile.*
+
+# IDE (opcional)
+.idea/
+*.iml
+
+# SO
+.DS_Store
+Thumbs.db
