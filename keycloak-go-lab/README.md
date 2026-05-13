@@ -1,6 +1,8 @@
 # keycloak-go-lab
 
-Exemplos mínimos em Go contra Keycloak (OIDC)
+Exemplos mínimos em Go contra Keycloak (OIDC).
+
+Documentação conceitual (realm, fluxos, tokens, admin): [../docs/README.md](../docs/README.md).
 
 ## Variáveis comuns
 
